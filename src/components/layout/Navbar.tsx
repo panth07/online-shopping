@@ -97,7 +97,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 onClick={() => setMobileMenuOpen(true)}
                 aria-label="Open navigation menu"
                 aria-expanded={mobileMenuOpen}
-                className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-[var(--radius-sm)] border border-[var(--color-border-subtle)] bg-[var(--color-bg-surface)] text-[var(--color-ink-primary)] hover:border-[var(--color-border-strong)] transition-colors cursor-pointer"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-[var(--radius-sm)] border border-[var(--color-border-subtle)] bg-[var(--color-bg-surface)] text-[var(--color-ink-primary)] hover:border-[var(--color-border-strong)] transition-colors cursor-pointer"
               >
                 <Menu className="h-5 w-5" />
               </button>
@@ -171,13 +171,13 @@ export const Navbar: React.FC<NavbarProps> = ({
         </Container>
       </header>
 
-      {/* Mobile Navigation Drawer */}
+      {/* Navigation Drawer */}
       {mobileMenuOpen && (
         <div
-          className="fixed inset-0 z-50 lg:hidden"
+          className="fixed inset-0 z-50"
           role="dialog"
           aria-modal="true"
-          aria-label="Mobile navigation"
+          aria-label="Navigation menu"
         >
           {/* Backdrop */}
           <div
